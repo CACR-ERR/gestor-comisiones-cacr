@@ -8,3 +8,6 @@ Prototipo estático. Abrir index.html o publicar los archivos en la raíz de Git
 - Analítica: adopción, actas, informes y actividad; no recopilar datos personales innecesarios. Actualmente solo se registran eventos locales de guardado.
 ## Prueba
 Crear proyecto con meta 10, programar sesión, crear acta asociada con avance 5 y compromiso con plazo; comprobar indicador 50%, cambiar estado del compromiso, recargar y verificar persistencia. Cambiar comisión y comprobar separación de datos de prueba. No es una prueba de seguridad.
+
+## v0.2
+Identidad actualizada y ejercicio ficticio precargado en Innovación si no hay registros existentes. Se conserva la clave de almacenamiento anterior. Datos locales, sin autenticación.
