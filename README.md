@@ -3,3 +3,6 @@ Prototipo estático. Subir contenido a raíz de GitHub Pages. Datos ficticios nu
 
 ## v0.4.1
 Inicio compacto, tipografía mayor, encabezados rojos y mensaje de estado al día cuando no hay alertas registradas. Conserva almacenamiento y demás módulos.
+
+
+v0.4.2: ancho maximo de 560 px para fichas de Inicio. Sin cambios de datos ni logica.
